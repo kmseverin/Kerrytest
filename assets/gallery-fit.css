@@ -1,0 +1,5 @@
+/* The gallery gutter extends 20px past the viewport. Clip that overflow
+   without changing the gallery column layout. */
+html {
+  overflow-x: hidden;
+}
