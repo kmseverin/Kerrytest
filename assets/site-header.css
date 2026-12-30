@@ -1,0 +1,19 @@
+/* Keep the sticky header opaque so page text does not show through the navigation. */
+.sticky-header {
+  background-color: #ffffff;
+}
+
+.sticky-header .elementor-element-71c48781,
+.sticky-header .elementor-element-71c48781 > .e-con-inner {
+  background-color: #ffffff !important;
+}
+
+html {
+  scroll-padding-top: 80px;
+}
+
+@media (max-width: 767px) {
+  html {
+    scroll-padding-top: 72px;
+  }
+}
